@@ -3,7 +3,8 @@ const excuses = [
   "Quelqu'un a débranché le switch pour brancher la bouilloire.",
   "Le certificat a expiré cette nuit à 4h12.",
   "Le câble est croisé, mais du mauvais côté.",
-  "Boucle de commutation, spanning-tree fait ce qu'il peut.",
+  "Boucle de commutation, spanning-tree fait ce qu'il peut."
+  "test"
   "Le pare-feu bloque, personne ne sait quelle règle.",
   "Le bail DHCP est parti en vacances.",
   "Ça marche sur ma machine virtuelle.",
